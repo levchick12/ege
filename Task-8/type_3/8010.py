@@ -1,6 +1,5 @@
 from string import printable as alph
 from itertools import *
-
 ans = 0
 for val in product(alph[:9], repeat = 7):
     val = ''.join(val)
