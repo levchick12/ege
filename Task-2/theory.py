@@ -22,19 +22,32 @@
 #############################################
 
 # Ручной метод анализа
-print('x y z w')
-for x in 0, 1:
-    for y in range(2):
-        for z in [0, 1]:
-            for w in (0, 1):
-                F = (x or y) and (not (y == z)) and (not w)
-                # Когда F по таблице истинно
-                if F:
-                    print(x, y, z, w)
+# print('x y z w')
+# for x in 0, 1:
+#     for y in range(2):
+#         for z in [0, 1]:
+#             for w in (0, 1):
+#                 F = (x or y) and (not (y == z)) and (not w)
+#                 # Когда F по таблице истинно
+#                 if F:
+#                     print(x, y, z, w)
+#
+#                 # Когда F по таблице ложно
+#                 if not F:
+#                     print(x, y, z, w)
+#
+#                 # Когда F по таблице то ложно, то истинно
+#                 print(x, y, z, w)
 
-                # Когда F по таблице ложно
-                if not F:
-                    print(x, y, z, w)
+#############################################
 
-                # Когда F по таблице то ложно, то истинно
-                print(x, y, z, w)
+# args - arguments
+def f(name, age):
+    return f'Клиенту {name} исполнилось {age} лет'
+data = ['Антон', 67]
+data_1 = [67 ,'Антон'] # неверно
+print(f(*data), '; ', f(*data_1))
+
+#  kwargs - keyword arguments
+data_key = {'name': 'Антон', 'age': '52'}
+print(f(**data_key))
